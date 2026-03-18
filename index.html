@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus | Next-Gen 3D Web</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 3D Background wrapped in Spline Viewer -->
+    <div class="spline-container">
+        <!-- Modern Spline component embeds the 3D scene -->
+        <script type="module" src="https://unpkg.com/@splinetool/viewer@1.9.54/build/spline-viewer.js"></script>
+        <spline-viewer url="https://prod.spline.design/6-8q3hXaXN5YUEAu/scene.splinecode"></spline-viewer>
+        <div class="loading-overlay" id="loading-overlay">
+            <div class="spinner"></div>
+            <span>Loading 3D Experience...</span>
+        </div>
+    </div>
+
+    <!-- Frontend UI Overlay -->
+    <div class="app-container">
+        
+        <!-- Navbar -->
+        <nav class="navbar glass-element">
+            <div class="logo">
+                Nexus<span>3D</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Showcase</a></li>
+                <li><a href="#">Pricing</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="login-btn">Log in</a>
+                <a href="#" class="btn primary-btn">Get Started</a>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <main class="hero-section">
+            <div class="hero-content glass-element slide-up">
+                <div class="badge">
+                    <span class="pulse"></span> New version 2.0 released
+                </div>
+                <h1>Immersive Web <br>Experiences</h1>
+                <p>Build stunning interactive 3D websites that captivate your audience. No coding required. Start crafting the future of the web today.</p>
+                
+                <div class="cta-group">
+                    <button class="btn primary-btn large">Start Creating <i class="ph ph-arrow-right"></i></button>
+                    <button class="btn secondary-btn large"><i class="ph ph-play-circle"></i> View Demo</button>
+                </div>
+                
+                <div class="social-proof">
+                    <div class="avatars">
+                        <img src="https://i.pravatar.cc/150?img=12" alt="Avatar">
+                        <img src="https://i.pravatar.cc/150?img=32" alt="Avatar">
+                        <img src="https://i.pravatar.cc/150?img=47" alt="Avatar">
+                        <div class="avatar-count">+2k</div>
+                    </div>
+                    <span>Trusted by innovative creators worldwide</span>
+                </div>
+            </div>
+        </main>
+
+        <!-- Interactive Drag Hint -->
+        <div class="drag-hint">
+            <i class="ph ph-hand-pointing"></i> Click and drag the background to explore
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
